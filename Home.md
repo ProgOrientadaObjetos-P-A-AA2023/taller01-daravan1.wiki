@@ -1,4 +1,4 @@
-#  Pilares fundamentales de Programación Orientada a Objetos.\
+#  Pilares fundamentales de Programación Orientada a Objetos.
 
 Nombre: Dara Van Gijsel
 
